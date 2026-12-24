@@ -11,5 +11,18 @@
         "DE:3B:3B:DB:A5:C0:B5:56:A8:E2:7A:1A:AF:5F:B0:54:EB:B9:FF:21:0A:F4:64:D5:72:C3:68:41:77:1D:CF:3E"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds",
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.techxchange.member",
+      "sha256_cert_fingerprints": [
+        "93:63:2E:59:E9:CB:6F:41:60:B6:D6:A4:7E:C3:AA:98:4E:A3:D4:5F:82:79:49:4A:B2:C6:F7:A2:C8:AC:0D:97"
+      ]
+    }
   }
 ]
