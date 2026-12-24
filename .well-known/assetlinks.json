@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds",
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.techxchange",
+      "sha256_cert_fingerprints": [
+        "DE:3B:3B:DB:A5:C0:B5:56:A8:E2:7A:1A:AF:5F:B0:54:EB:B9:FF:21:0A:F4:64:D5:72:C3:68:41:77:1D:CF:3E"
+      ]
+    }
+  }
+]
